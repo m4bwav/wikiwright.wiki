@@ -332,7 +332,8 @@ It replaces every occurrence, including one that names the placeholder in prose,
 
 `diffout OLD NEW [--skip REGEX] [--mask REGEX] [--context N] [--save FILE] [--keep-paths] [--keep-node]`
 
-Since 0.9.3, recordings with `=== label ===` markers split only at those markers. Markdown headings printed
+Since 0.9.3, recordings with `=== label ===` markers split only at those markers; since 0.9.4 the
+closing `===` is optional, so `=== label` works too. A line of bare `=` signs is not a marker. Markdown headings printed
 by a command remain in its body. If no explicit markers appear, the legacy `## label` convention still
 applies. Repeated labels get ` #2`, ` #3` and so on. Use one convention consistently within a recording.
 The offline regressions cover explicit markers, payload headings, duplicate labels and legacy recordings.

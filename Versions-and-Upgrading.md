@@ -4,6 +4,7 @@ Every release has a tag `vX.Y.Z` and a GitHub Release whose notes are its change
 
 | Version | Released | What it added |
 |---|---|---|
+| 0.9.4 | 2026-10-27 | `=== label` section markers work without the closing `===` (issue #10) |
 | 0.9.3 | 2026-10-27 | explicit `=== label ===` transcript sections keep payload Markdown headings intact; tag-archive verification, persistent scratch and process-ownership lessons; research refreshed |
 | 0.9.2 | 2026-10-05 | root plugin manifest for Copilot CLI and catalog intake |
 | 0.9.1 | 2026-10-03 | directory metadata, pinned launchers and documentation fixes |
@@ -19,8 +20,14 @@ Every release has a tag `vX.Y.Z` and a GitHub Release whose notes are its change
 | 0.2.0 | 2026-09-28 | `outputs`; `check --partial`; `preflight` reports that switching the feature on does not create the wiki repository; golden captures feed Versions and upgrading |
 | 0.1.0 | 2026-09-28 | the skill's eight steps and the helper's `preflight`, `check`, `live` and `unbs` |
 
-The current version is 0.9.3, tag `v0.9.3` at `bfb8563`. The installation transcripts below remain the
+The current version is 0.9.4, tag `v0.9.4` at `a302891`. The installation transcripts below remain the
 0.9.0 recordings from 2026-10-03.
+
+## From 0.9.3 to 0.9.4
+
+Nothing to change. Recordings whose case headers are `=== label` with no closing `===` now split by case;
+before, diffout ignored them and split on any `##` headings in the output. On editwright's 57-case
+recordings the count went from 8 sections to 58 (57 cases and the preamble).
 
 ## From 0.9.2 to 0.9.3
 
