@@ -57,7 +57,7 @@ The fix is to add the case to the verification program, run it, and paste what i
 - [What the helper checks](What-The-Helper-Checks): the rules behind `check`, `outputs`, `snippets` and `live`, and the markers that steer them.
 - [Commands](Commands): every subcommand of `wikiwright.py`, its options, output and exit codes.
 - [Recipes](Recipes): asking the agent, gating a wiki before a push, updating for a release, surveying a package.
-- [Versions and upgrading](Versions-and-Upgrading): what each release from 0.1.0 to 0.9.0 added, and how to update each install.
+- [Versions and upgrading](Versions-and-Upgrading): what each release from 0.1.0 to 0.9.3 added, and how to update each install.
 - [FAQ](FAQ): the first-page click, Windows path limits, other registries and hosts, stale installs.
 - [Development](Development): the tests, CI, the eval suite and how a release is made.
 
@@ -67,4 +67,8 @@ The fix is to add the case to the verification program, run it, and paste what i
 - [The skill's changelog](https://github.com/m4bwav/wikiwright/blob/master/skills/wikiwright/CHANGELOG.md)
 - [Issues](https://github.com/m4bwav/wikiwright/issues)
 
-The current version is 0.9.0, released on 2026-10-01.
+The current version is [0.9.3](https://github.com/m4bwav/wikiwright/releases/tag/v0.9.3), released on
+2026-10-27 UTC. It adds explicit transcript sections for commands that print Markdown headings.
+The command transcripts marked 0.9.0 remain historical recordings; the 0.9.3 section behavior is covered by
+the helper's offline tests. The release ran 96 Python tests without failures and 22 Node tests
+(19 passed, three platform skips).

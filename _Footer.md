@@ -1,1 +1,1 @@
-This wiki describes wikiwright 0.9.0 (master at a809eff) and was last updated on 2026-10-03. The skill is MIT licensed. Report problems in the [issues](https://github.com/m4bwav/wikiwright/issues).
+This wiki covers wikiwright 0.9.3, with older transcripts explicitly dated on their pages. Updated on 2026-10-26. The skill is MIT licensed. Report problems in the [issues](https://github.com/m4bwav/wikiwright/issues). Current release: [0.9.3](https://github.com/m4bwav/wikiwright/releases/tag/v0.9.3).

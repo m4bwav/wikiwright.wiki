@@ -4,6 +4,9 @@ Every release has a tag `vX.Y.Z` and a GitHub Release whose notes are its change
 
 | Version | Released | What it added |
 |---|---|---|
+| 0.9.3 | 2026-10-27 | explicit `=== label ===` transcript sections keep payload Markdown headings intact; tag-archive verification, persistent scratch and process-ownership lessons; research refreshed |
+| 0.9.2 | 2026-10-05 | root plugin manifest for Copilot CLI and catalog intake |
+| 0.9.1 | 2026-10-03 | directory metadata, pinned launchers and documentation fixes |
 | 0.9.0 | 2026-10-01 | `scaffold nuget` and the NuGet template in sections; references split by package kind, so a run reads only the files its package's traits need; the command-line tool page set, tested; guidance for packages that run an external program or whose output depends on time; `check` no longer calls a sentence-case heading of proper nouns Title Case |
 | 0.8.0 | 2026-09-30 | `scaffold npm`; the npm template replays both golden capture formats and compiles TypeScript snippets; the F# gate runs for real; `registry` prints last week's downloads per version |
 | 0.7.2 | 2026-09-30 | `check` fails a first heading that repeats the page title GitHub prints |
@@ -16,7 +19,14 @@ Every release has a tag `vX.Y.Z` and a GitHub Release whose notes are its change
 | 0.2.0 | 2026-09-28 | `outputs`; `check --partial`; `preflight` reports that switching the feature on does not create the wiki repository; golden captures feed Versions and upgrading |
 | 0.1.0 | 2026-09-28 | the skill's eight steps and the helper's `preflight`, `check`, `live` and `unbs` |
 
-The current version is 0.9.0, the same commit as `master` on 2026-10-03.
+The current version is 0.9.3, tag `v0.9.3` at `bfb8563`. The installation transcripts below remain the
+0.9.0 recordings from 2026-10-03.
+
+## From 0.9.2 to 0.9.3
+
+Legacy `## label` transcripts keep their behavior. If a command prints Markdown, switch the verifier's
+case headers to `=== label ===` throughout the recording. diffout then leaves payload headings inside
+their case. No new runtime dependencies or CLI options are required.
 
 ## What can break after an upgrade
 

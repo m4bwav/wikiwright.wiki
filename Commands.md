@@ -332,7 +332,13 @@ It replaces every occurrence, including one that names the placeholder in prose,
 
 `diffout OLD NEW [--skip REGEX] [--mask REGEX] [--context N] [--save FILE] [--keep-paths] [--keep-node]`
 
-Splits two outputs of a verification script at their `## label` lines and compares them section by section. Line endings, trailing spaces and local ports (`127.0.0.1:<digits>`, `localhost:<digits>`) are normalised first, so a new fixture port is not a change.
+Since 0.9.3, recordings with `=== label ===` markers split only at those markers. Markdown headings printed
+by a command remain in its body. If no explicit markers appear, the legacy `## label` convention still
+applies. Repeated labels get ` #2`, ` #3` and so on. Use one convention consistently within a recording.
+The offline regressions cover explicit markers, payload headings, duplicate labels and legacy recordings.
+
+Line endings, trailing spaces and local ports (`127.0.0.1:<digits>`, `localhost:<digits>`) are normalised first,
+so a new fixture port is not a change. The transcripts below are the dated 0.9.0 recordings.
 
 | Option | What it does |
 |---|---|
