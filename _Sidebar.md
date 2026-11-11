@@ -7,6 +7,7 @@ Using it
 - [What the helper checks](What-The-Helper-Checks)
 - [Commands](Commands)
 - [Recipes](Recipes)
+- [Works with](Works-With)
 - [FAQ](FAQ)
 
 The releases

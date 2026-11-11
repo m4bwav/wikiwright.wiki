@@ -73,3 +73,7 @@ editwright-style recordings by case. 0.9.3 added explicit transcript sections fo
 Markdown headings. The command transcripts marked 0.9.0 remain historical recordings; the section behavior
 is covered by the helper's offline tests. The release ran 97 Python tests without failures and 22 Node
 tests (19 passed, three platform skips).
+
+## Works with
+
+Which other plugins pair with this one, and what each pair gives you: [Works with](Works-With).
