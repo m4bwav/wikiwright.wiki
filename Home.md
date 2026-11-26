@@ -1,6 +1,6 @@
 wikiwright is an agent skill that writes a repository's GitHub wiki and keeps it current. The agent reads the repository and its npm or NuGet registry entry, and runs every example the pages will show against the version users install. Then it writes the pages with a sidebar and footer, pushes them to the `.wiki.git` repository and checks that each page is live. At the next release it runs the same examples again and fixes the pages whose output changed.
 
-It ships as a Claude Code plugin and as a plain `skills/wikiwright` folder that other agents reading `SKILL.md` skills can load. The mechanical half is `wikiwright.py`, a single standard-library Python script with eleven subcommands that the agent (or you) can run on their own.
+It ships as an agent plugin and as a plain `skills/wikiwright` folder that other agents reading `SKILL.md` skills can load. The mechanical half is `wikiwright.py`, a single standard-library Python script with eleven subcommands that the agent (or you) can run on their own.
 
 ## Install
 
