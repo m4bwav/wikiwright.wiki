@@ -1,5 +1,3 @@
-# Works with
-
 ## everkeep
 
 **Handoff.** [everkeep](https://github.com/m4bwav/everkeep)'s repo check reports `wiki: gap` when a repo has no wiki or one older than the latest release, and hands the repo to wikiwright. wikiwright surveys the repo and its registry, writes the pages, checks every example and pushes the wiki repository.

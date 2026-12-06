@@ -1,8 +1,17 @@
 [Home](Home)
 
-Using it
+Setup
 
 - [Getting started](Getting-Started)
+- [Install Python](Install-Python)
+- [Install Git](Install-Git)
+- [Install the GitHub CLI](Install-GitHub-CLI)
+- [Install Node](Install-Node)
+- [Install .NET](Install-DotNet)
+- [Troubleshooting](Troubleshooting)
+
+Using it
+
 - [How the skill works](How-The-Skill-Works)
 - [What the helper checks](What-The-Helper-Checks)
 - [Commands](Commands)

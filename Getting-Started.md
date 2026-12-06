@@ -1,9 +1,19 @@
+New to this? Do these in order, skipping any you already have.
+
+1. Python 3.9 or later ([Install Python](Install-Python)).
+2. Git ([Install Git](Install-Git)).
+3. The GitHub CLI, signed in ([Install the GitHub CLI](Install-GitHub-CLI)).
+4. For an npm package's wiki, Node.js ([Install Node](Install-Node)); for a NuGet package's wiki, the .NET 10 SDK ([Install .NET](Install-DotNet)).
+5. The plugin, as below.
+
+Stuck? See [Troubleshooting](Troubleshooting).
+
 wikiwright is one folder, `skills/wikiwright`, holding `SKILL.md`, its `references/`, the verification `templates/` and the helper `scripts/wikiwright.py`. Each install route below puts that folder where an agent looks for skills.
 
 ## What it needs
 
 - An agent that reads `SKILL.md` skills. Claude Code is the one it was built and tested with; any other agent that loads Agent Skills can read the folder, but none was tested for this wiki.
-- Python 3.9 or later as `python` (or `python3` on macOS and Linux) for the helper. It imports only the standard library. The examples on this wiki ran on Windows 11 with Python 3.14.6 and again with 3.9.25; the only differences were in argparse's layout of the help text. The repository's CI runs the tests on Ubuntu, macOS and Windows with Python 3.9 and 3.13.
+- [Python](Install-Python) 3.9 or later as `python` (or `python3` on macOS and Linux) for the helper. It imports only the standard library. The examples on this wiki ran on Windows 11 with Python 3.14.6 and again with 3.9.25; the only differences were in argparse's layout of the help text. The repository's CI runs the tests on Ubuntu, macOS and Windows with Python 3.9 and 3.13.
 - `git`, to clone and push the wiki repository.
 - The GitHub CLI, `gh`, logged in, for `preflight` (it calls `gh repo view` and, with `--enable`, `gh repo edit`).
 - For the verification run itself, whatever the package needs: Node.js for an npm package, the .NET 10 SDK for a NuGet package. The helper does not need either.
