@@ -15,6 +15,7 @@ Errors:
 - A first heading with the same words as the file name, which GitHub already prints as the page title, and the same heading twice in a row.
 - A wikilink (`[[Page]]`) outside code; on Gitea, Forgejo and GitLab this is a warning instead.
 - A link to a page that does not exist, a link ending in `.md`, and an anchor (`Page#heading` or `#heading`) with no matching heading. Anchors are slugged the way the host does it.
+- An audio file link (`.mp3`, `.wav`, `.ogg`, `.flac` and the like), an `<audio>` or `<video>` tag, or a link to an `.mp4` that is not a `github.com/user-attachments` URL (since 1.3.0). GitHub strips the tags and serves raw wiki files as downloads, so audio ships as an MP4 whose video highlights each part as it plays, uploaded as a user attachment, its URL alone on a line.
 - A footer that does not name the `--version` given, or names no date in `YYYY-MM-DD` form.
 
 Warnings:
@@ -23,6 +24,7 @@ Warnings:
 - A page the sidebar does not link.
 - A link whose case differs from the file name, and a site-absolute link (`/owner/repo/...`), which breaks outside github.com.
 - `Home.md` not mentioning the `--version` given.
+- A long page: more than 250 non-blank lines or 15 images and players (`--max-lines`, `--max-examples`; since 1.3.0). A reader should not scroll more than a few screens; split a long Gallery or Recipes page into category sub-pages behind a short index.
 
 Code blocks and inline code are blanked before links, wikilinks and headings are read, so an example of a broken link inside a fence is not reported.
 

@@ -116,13 +116,15 @@ $ echo $?
 
 ## check
 
-`check DIR [--version X] [--partial] [--host KIND]`
+`check DIR [--version X] [--partial] [--host KIND] [--max-lines N] [--max-examples N]`
 
 | Option | What it does |
 |---|---|
 | `--version X` | the footer must name X and a date; `Home.md` should mention X (a warning) |
 | `--partial` | a draft of some pages: no sidebar or footer required |
 | `--host KIND` | the host's rules for navigation files, wikilinks, anchors and file names (default `github`) |
+| `--max-lines N` | warn when a page has more than N non-blank lines (default 250; since 1.3.0) |
+| `--max-examples N` | warn when a page shows more than N images or players (default 15; since 1.3.0) |
 
 A draft with most of the common mistakes. `draft-wiki/Home.md`:
 

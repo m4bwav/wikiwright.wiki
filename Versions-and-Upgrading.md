@@ -4,6 +4,8 @@ Every release has a tag `vX.Y.Z` and a GitHub Release whose notes are its change
 
 | Version | Released | What it added |
 |---|---|---|
+| 1.3.0 | 2026-12-19 | `check` errors on audio file links, media tags and MP4 links that are not user attachments, and warns on long pages (`--max-lines`, `--max-examples`); the audio rule (MP4 with a video that highlights each part as it plays) and the page-length rule of thumb |
+| 1.0.0-1.2.0 | 2026-11-09 to 2026-12-06 | see the [changelog](https://github.com/m4bwav/wikiwright/blob/master/skills/wikiwright/CHANGELOG.md): the pre-push `hook`, linked images checked as files, the prerequisites page set |
 | 0.9.4 | 2026-10-27 | `=== label` section markers work without the closing `===` (issue #10) |
 | 0.9.3 | 2026-10-27 | explicit `=== label ===` transcript sections keep payload Markdown headings intact; tag-archive verification, persistent scratch and process-ownership lessons; research refreshed |
 | 0.9.2 | 2026-10-05 | root plugin manifest for Copilot CLI and catalog intake |
@@ -20,7 +22,7 @@ Every release has a tag `vX.Y.Z` and a GitHub Release whose notes are its change
 | 0.2.0 | 2026-09-28 | `outputs`; `check --partial`; `preflight` reports that switching the feature on does not create the wiki repository; golden captures feed Versions and upgrading |
 | 0.1.0 | 2026-09-28 | the skill's eight steps and the helper's `preflight`, `check`, `live` and `unbs` |
 
-The current version is 0.9.4, tag `v0.9.4` at `a302891`. The installation transcripts below remain the
+The current version is 1.3.0, tag `v1.3.0` at `9e9ceda`. The installation transcripts below remain the
 0.9.0 recordings from 2026-10-03.
 
 ## From 0.9.3 to 0.9.4
