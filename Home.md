@@ -56,7 +56,7 @@ The fix is to add the case to the verification program, run it, and paste what i
 - [How the skill works](How-The-Skill-Works): the eight steps, update mode, what the agent asks of you and what it never does.
 - [What the helper checks](What-The-Helper-Checks): the rules behind `check`, `outputs`, `snippets` and `live`, and the markers that steer them.
 - [Commands](Commands): every subcommand of `wikiwright.py`, its options, output and exit codes.
-- [Command list](Command-List): every command of `wikiwright.py` 1.7.1 with its options, from the tool's own help.
+- [Command list](Command-List): every command of `wikiwright.py` 1.7.2 with its options, from the tool's own help.
 - [Recipes](Recipes): asking the agent, gating a wiki before a push, updating for a release, surveying a package.
 - [Versions and upgrading](Versions-and-Upgrading): what each release from 0.1.0 to 1.3.0 added, and how to update each install.
 - [FAQ](FAQ): the first-page click, Windows path limits, other registries and hosts, stale installs.
