@@ -15,6 +15,7 @@ Using it
 - [How the skill works](How-The-Skill-Works)
 - [What the helper checks](What-The-Helper-Checks)
 - [Commands](Commands)
+- [Command list](Command-List)
 - [Recipes](Recipes)
 - [Works with](Works-With)
 - [FAQ](FAQ)
