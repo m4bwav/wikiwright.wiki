@@ -21,6 +21,7 @@ Python 3.9's argparse wraps the `...` onto a third line and says "optional argum
 | [check](#check) | lint a wiki working copy | none |
 | [outputs](#outputs) | every output a page shows is in the saved verification output | none |
 | [snippets](#snippets) | every code block a page shows is in the verification program | none |
+| [commands](#commands) | the commands the pages show against the tool's own help; `--write` saves that help as a page | none |
 | [live](#live) | the published pages answer and render | github.com (or the other host) |
 | [unbs](#unbs) | replace backslash placeholders with backslashes | none |
 | [diffout](#diffout) | compare two runs of a verification script, section by section | none |
@@ -50,6 +51,7 @@ $ echo $?
 
 With stderr thrown away, the usage error disappears and the `check` error does not:
 
+<!-- commands: skip (publish is an unknown command on purpose) -->
 ```console
 $ python skills/wikiwright/scripts/wikiwright.py publish 2>/dev/null
 $ echo $?
@@ -285,6 +287,49 @@ $ echo $?
 ```
 
 The `pip install` block only runs a command, so it is counted and not checked. A page whose code differs from the program is on [Home](Home#what-the-helper-catches).
+
+## commands
+
+`commands DIR [--write] [--page FILE] [--version X] [--name NAME] [--alias NAME] [--options] -- COMMAND...`
+
+Runs `COMMAND --help`, and `--help` of every subcommand down to two levels, and compares what it says with the command lines on the pages. Nothing but `--help` is run. A command or an option that the tool does not have is an error; what no page names is a warning. New in 1.7.0; the outputs here are from 1.7.2.
+
+`widget.py` has two commands, `sort FILE [--reverse]` and `count FILE`. `pages/Usage.md` shows an option that never existed and a command that is gone:
+
+<!-- commands: skip (widget.py is the example) -->
+```console
+$ python skills/wikiwright/scripts/wikiwright.py commands pages -- python widget.py
+Usage.md:4: error: widget.py: sort has no option --backwards
+Usage.md:5: error: widget.py: no command 'shuffle'
+warn: on no page: 1 of 2 commands: count
+warn: on no page: 1 of the options (--options lists them)
+commands: widget.py, 2 commands; 2 command lines on the pages, 2 errors
+$ echo $?
+1
+```
+
+With the page put right, `--write` saves the tool's help as a page of its own, `Command-List.md`: a table with one line per command, then each command's help, folded. The next release renews it with the same line.
+
+<!-- commands: skip (widget.py is the example) -->
+```console
+$ python skills/wikiwright/scripts/wikiwright.py commands pages --write --version 2.4.0 -- python widget.py
+Command-List.md: written
+commands: widget.py, 2 commands; 1 command lines on the pages, 0 errors
+$ echo $?
+0
+```
+
+Run it again without `--write` to see whether the saved page is still what the tool says. Without `--version` the page is compared under the version it names:
+
+<!-- commands: skip (widget.py is the example) -->
+```console
+$ python skills/wikiwright/scripts/wikiwright.py commands pages -- python widget.py
+commands: widget.py, 2 commands; 1 command lines on the pages, 0 errors
+$ echo $?
+0
+```
+
+`--name` is what the pages call the tool when that is not its file name, `--alias` another name for it, such as `TW` in `TW check`. `--options` lists the options no page names. A block is left out when the line before it is `<!-- commands: skip (reason) -->`. The [command list](Command-List) of this wiki is written this way.
 
 ## live
 

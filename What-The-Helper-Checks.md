@@ -68,6 +68,12 @@ A shell block that only runs commands (`pip install widget`, `dotnet add package
 
 When a block is missing, the error names the first line that is in no program, or says that every line is somewhere but not as one run.
 
+## commands: the pages against the tool itself
+
+`commands DIR -- COMMAND...` asks the tool for its help and compares it with every command line on the pages. An error is a command or an option that the tool no longer has, or a saved command list that is behind the help. Warnings count the commands and options that no page names, and the commands the help says nothing about. A wiki falls behind mostly by what it leaves out: of 71 wikis measured on 2026-12-22, 44 described an older version, none showed a command that was gone, and 26 of 75 tools had commands on no page. That is why `--write` saves the whole help as a page: it cannot fall behind without `commands` saying so.
+
+It reads Python tools built on `argparse` and other tools that print their commands in the same shape. Blocks that show a refused command, and lines the tool hands on to another program (`-- COMMAND...`), are not checked.
+
 ## live: the published pages
 
 `live OWNER/REPO DIR` fetches every page of the working copy from `https://github.com/OWNER/REPO/wiki/<Page>` and expects 200, or a 301 from `Home` to `/wiki`. It fetches the wiki root and looks for the text of the sidebar and footer in it. Then it checks every `Page#anchor` link in the working copy against the `id="user-content-..."` ids on the rendered target page, using the pages it already fetched. `--no-anchors` skips that last part.

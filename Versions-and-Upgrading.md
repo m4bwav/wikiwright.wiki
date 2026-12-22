@@ -4,6 +4,9 @@ Every release has a tag `vX.Y.Z` and a GitHub Release whose notes are its change
 
 | Version | Released | What it added |
 |---|---|---|
+| 1.7.2 | 2026-12-22 | `commands` without `--version` accepts a saved list under the version it names; `releasecheck` reads the root `plugin.json` too |
+| 1.7.1 | 2026-12-22 | `commands` also reads a command list that a tool prints in its own description, and warns about paths of your computer on the saved page |
+| 1.7.0 | 2026-12-22 | `commands` compares the pages with the tool's own `--help`, and `--write` saves that help as a page |
 | 1.6.0 | 2026-12-22 | `check` errors on table rows that lose their last cells. The pre-push hook runs `check`, so a push that went through before can be refused: put a backslash before the pipe |
 | 1.5.0 | 2026-12-21 | `check` and `live` look at embedded pictures (`--no-images` skips that); a reference for plugins and tools that no registry carries |
 | 1.4.0 | 2026-12-20 | on gallery pages, `check` errors on an item without a description or a recipe |
@@ -25,7 +28,7 @@ Every release has a tag `vX.Y.Z` and a GitHub Release whose notes are its change
 | 0.2.0 | 2026-09-28 | `outputs`; `check --partial`; `preflight` reports that switching the feature on does not create the wiki repository; golden captures feed Versions and upgrading |
 | 0.1.0 | 2026-09-28 | the skill's eight steps and the helper's `preflight`, `check`, `live` and `unbs` |
 
-The current version is 1.6.0, tag `v1.6.0` at `2ec240e`. The installation transcripts below remain the
+The current version is 1.7.2, tag `v1.7.2` at `95238b6`. The installation transcripts below remain the
 0.9.0 recordings from 2026-10-03.
 
 ## From 0.9.3 to 0.9.4
