@@ -4,6 +4,9 @@ Every release has a tag `vX.Y.Z` and a GitHub Release whose notes are its change
 
 | Version | Released | What it added |
 |---|---|---|
+| 1.6.0 | 2026-12-22 | `check` errors on table rows that lose their last cells. The pre-push hook runs `check`, so a push that went through before can be refused: put a backslash before the pipe |
+| 1.5.0 | 2026-12-21 | `check` and `live` look at embedded pictures (`--no-images` skips that); a reference for plugins and tools that no registry carries |
+| 1.4.0 | 2026-12-20 | on gallery pages, `check` errors on an item without a description or a recipe |
 | 1.3.0 | 2026-12-19 | `check` errors on audio file links, media tags and MP4 links that are not user attachments, and warns on long pages (`--max-lines`, `--max-examples`); the audio rule (MP4 with a video that highlights each part as it plays) and the page-length rule of thumb |
 | 1.0.0-1.2.0 | 2026-11-09 to 2026-12-06 | see the [changelog](https://github.com/m4bwav/wikiwright/blob/master/skills/wikiwright/CHANGELOG.md): the pre-push `hook`, linked images checked as files, the prerequisites page set |
 | 0.9.4 | 2026-10-27 | `=== label` section markers work without the closing `===` (issue #10) |
@@ -22,7 +25,7 @@ Every release has a tag `vX.Y.Z` and a GitHub Release whose notes are its change
 | 0.2.0 | 2026-09-28 | `outputs`; `check --partial`; `preflight` reports that switching the feature on does not create the wiki repository; golden captures feed Versions and upgrading |
 | 0.1.0 | 2026-09-28 | the skill's eight steps and the helper's `preflight`, `check`, `live` and `unbs` |
 
-The current version is 1.3.0, tag `v1.3.0` at `9e9ceda`. The installation transcripts below remain the
+The current version is 1.6.0, tag `v1.6.0` at `2ec240e`. The installation transcripts below remain the
 0.9.0 recordings from 2026-10-03.
 
 ## From 0.9.3 to 0.9.4

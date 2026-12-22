@@ -10,6 +10,9 @@ Errors:
 - `_Sidebar.md` or `_Footer.md` missing, unless `--partial` says the folder is a draft of a few pages.
 - A carriage return anywhere in a page (wiki pages are LF only), or a byte order mark.
 - A code fence that is never closed.
+- A table row with text past the last column of its header, which GitHub drops from the page without a message (since 1.6.0). A pipe inside backticks starts a new cell too, unless a backslash stands right before it.
+- An embedded picture the wiki does not hold, or holds under another spelling (since 1.5.0).
+- On a page with "gallery" in its name, a picture or player without a description before it or a recipe after it (since 1.4.0).
 - A backslash placeholder, &lt;BS&gt;, left on any line, code blocks included (see [Backslashes](#backslashes)).
 - AI attribution on any line: a `Co-Authored-By` trailer, or "generated with" or "written by" followed by Claude, ChatGPT, Copilot or "an AI".
 - A first heading with the same words as the file name, which GitHub already prints as the page title, and the same heading twice in a row.
