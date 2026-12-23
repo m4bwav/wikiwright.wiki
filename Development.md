@@ -5,8 +5,8 @@ The repository holds one plugin with one skill. `AGENTS.md` at the root has the 
 | Path | What it holds |
 |---|---|
 | `.claude-plugin/` | `plugin.json` (name, version, keywords) and `marketplace.json`, which makes the repository its own marketplace |
-| `skills/wikiwright/SKILL.md` | the eight steps, update mode, the hand-over with package-modernize |
-| `skills/wikiwright/references/` | page sets, publishing, other hosts, and one core file per registry (`npm.md`, `nuget.md`) plus files read only for a package's traits: requests, files on disk, golden captures, a command line, external programs and media, time and state |
+| `skills/wikiwright/SKILL.md` | the guide loaded at every use: the eight steps, each with its rule, its command and the page to open. A test keeps it under 13,000 bytes |
+| `skills/wikiwright/references/` | what a step opens: verifying examples, writing pages, the checks, publishing, updating, page sets, other hosts, plugins that no registry carries, one core file per registry (`npm.md`, `nuget.md`), and files read only for a package's traits: requests, files on disk, golden captures, a command line, external programs and media, time and state |
 | `skills/wikiwright/templates/` | the npm and NuGet verification templates, the host-fixture and file-tree kits, the sidebar and footer, and the wiki note template |
 | `skills/wikiwright/scripts/wikiwright.py` | the helper, one standard-library file |
 | `skills/wikiwright/` evergreen files | `evergreen.json` (state and schedule), `RESEARCH.md`, `CHANGELOG.md`, `LEARNINGS.md` and its archive, `TESTS.md`, `MAINTENANCE.md`, `evals/evals.json` |
@@ -20,7 +20,7 @@ From the repository root:
 
 ```console
 $ python tests/test_wikiwright.py 2>&1 | tail -3
-Ran 94 tests in 11.625s
+Ran 132 tests in 23.951s
 
 OK
 $ node --test tests/host-fixture.test.mjs tests/file-tree.test.mjs tests/snippet.test.mjs | grep -E ' (tests|pass|fail|skipped) [0-9]'
@@ -30,7 +30,7 @@ $ node --test tests/host-fixture.test.mjs tests/file-tree.test.mjs tests/snippet
 ℹ skipped 1
 ```
 
-That was on Windows with Python 3.14.6 and Node 24.18.0; Python 3.9.25 also passed all 94. The skipped Node test sets a folder's mode, which Windows ignores. The host-fixture tests need OpenSSL 3 and skip themselves without it; they make no network requests. `node --test` here ran with Node 24, the version CI uses.
+That was 1.8.0 on Windows with Python 3.14.6 and Node 24.18.0. The workflow below passed on Python 3.9 and 3.13 on all three systems. The skipped Node test sets a folder's mode, which Windows ignores. The host-fixture tests need OpenSSL 3 and skip themselves without it; they make no network requests. `node --test` here ran with Node 24, the version CI uses.
 
 ## Continuous integration
 
@@ -46,13 +46,13 @@ That was on Windows with Python 3.14.6 and Node 24.18.0; Python 3.9.25 also pass
 
 ## The eval suite
 
-`skills/wikiwright/evals/evals.json` holds nine cases: three trigger prompts that must load the skill, two decoys that must not (one asks to edit a README), three action cases graded on evidence in the run's trace, and one outcome case. Triggers and decoys run with `claude plugin eval`; the action cases run through `evals/run-suite.sh`, with and without the skill, and are graded by `evals/grade-action.py`. The last recorded run, T-20261001-1 on 2026-10-01, passed 9 of 9. The suite was not run for this wiki.
+`skills/wikiwright/evals/evals.json` holds nine cases: three trigger prompts that must load the skill, two decoys that must not (one asks to edit a README), three action cases graded on evidence in the run's trace, and one outcome case. Triggers and decoys run with `claude plugin eval`; the action cases run through `evals/run-suite.sh`, with and without the skill, and are graded by `evals/grade-action.py`. The last full run, T-20261001-1 on 2026-10-01, passed 9 of 9. For 1.8.0 the suite was not run again: one planning prompt was given to a small model with the old guide and with the new one, twice each, and `TESTS.md` says what came back.
 
 Headless eval runs can write into the source folder, so the driver ends by printing `git status --short`. Commit before a suite and edit nothing under `skills/` while one runs.
 
 ## Evergreen
 
-The skill is an evergreen unit, tier `fast`, checked every 14 days: GitHub's wiki rules, the registries' APIs and the tools for checking documentation examples are re-researched from primary sources. `evergreen.json` says the next check is due on 2026-10-12. `MAINTENANCE.md` is a self-contained copy of the protocol for machines without the evergreen plugin.
+The skill is an evergreen unit, tier `fast`, checked every 21 days at present: GitHub's wiki rules, the registries' APIs and the tools for checking documentation examples are re-researched from primary sources. `evergreen.json` says when the next check is due (2027-01-07 in 1.8.0). `MAINTENANCE.md` is a self-contained copy of the protocol for machines without the evergreen plugin.
 
 ## Making a release
 

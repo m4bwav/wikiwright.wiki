@@ -4,6 +4,8 @@ Every release has a tag `vX.Y.Z` and a GitHub Release whose notes are its change
 
 | Version | Released | What it added |
 |---|---|---|
+| 1.8.0 | 2026-12-23 | the guide the agent loads at every use went from 28 KB to 13 KB; the details are on reference pages it opens when a step needs them |
+| 1.7.3 | 2026-12-22 | `commands` reads tools whose command group has a name of its own (`COMMAND ...`); `check` no longer takes a sound file that a sentence only names for a broken player |
 | 1.7.2 | 2026-12-22 | `commands` without `--version` accepts a saved list under the version it names; `releasecheck` reads the root `plugin.json` too |
 | 1.7.1 | 2026-12-22 | `commands` also reads a command list that a tool prints in its own description, and warns about paths of your computer on the saved page |
 | 1.7.0 | 2026-12-22 | `commands` compares the pages with the tool's own `--help`, and `--write` saves that help as a page |
@@ -28,7 +30,7 @@ Every release has a tag `vX.Y.Z` and a GitHub Release whose notes are its change
 | 0.2.0 | 2026-09-28 | `outputs`; `check --partial`; `preflight` reports that switching the feature on does not create the wiki repository; golden captures feed Versions and upgrading |
 | 0.1.0 | 2026-09-28 | the skill's eight steps and the helper's `preflight`, `check`, `live` and `unbs` |
 
-The current version is 1.7.2, tag `v1.7.2` at `95238b6`. The installation transcripts below remain the
+The current version is 1.8.0, tag `v1.8.0` at `5e02fd3`. The installation transcripts below remain the
 0.9.0 recordings from 2026-10-03.
 
 ## From 0.9.3 to 0.9.4

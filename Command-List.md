@@ -1,6 +1,6 @@
 <!-- wikiwright commands: written from the tool's own help. Run the command again instead of editing. -->
 
-Every command of `wikiwright.py` 1.7.3, printed from the tool's own help.
+Every command of `wikiwright.py` 1.8.0, printed from the tool's own help.
 
 | command | what it does |
 |---|---|
@@ -58,7 +58,7 @@ usage: wikiwright.py check [-h] [--max-lines MAX_LINES] [--max-examples MAX_EXAM
                            dir
 
 positional arguments:
-  dir
+  dir                   the wiki's working copy
 
 options:
   -h, --help            show this help message and exit
@@ -85,7 +85,7 @@ Install a pre-push hook in a wiki clone that runs check
 usage: wikiwright.py hook [-h] [--full] [--remove] dir
 
 positional arguments:
-  dir
+  dir         the wiki's working copy
 
 options:
   -h, --help  show this help message and exit
@@ -209,7 +209,7 @@ Replace &lt;BS> placeholders with backslashes
 usage: wikiwright.py unbs [-h] files [files ...]
 
 positional arguments:
-  files
+  files       pages to rewrite in place
 
 options:
   -h, --help  show this help message and exit
