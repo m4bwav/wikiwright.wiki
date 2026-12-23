@@ -1,6 +1,6 @@
 <!-- wikiwright commands: written from the tool's own help. Run the command again instead of editing. -->
 
-Every command of `wikiwright.py` 1.7.2, printed from the tool's own help.
+Every command of `wikiwright.py` 1.7.3, printed from the tool's own help.
 
 | command | what it does |
 |---|---|
